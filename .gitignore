@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+hostelverse-demo-data.json
+hostelverse-v2-data.json
+*.log
+.DS_Store
